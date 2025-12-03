@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/Collections/Practice of Collection Framework/Advance/Advance.iml" filepath="$PROJECT_DIR$/Collections/Practice of Collection Framework/Advance/Advance.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Collections/Practice of Collection Framework/Basics/Basics.iml" filepath="$PROJECT_DIR$/Collections/Practice of Collection Framework/Basics/Basics.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Collections/Collections.iml" filepath="$PROJECT_DIR$/Collections/Collections.iml" />
+      <module fileurl="file://$PROJECT_DIR$/DoublyLinkLIst/DoublyLinkLIst.iml" filepath="$PROJECT_DIR$/DoublyLinkLIst/DoublyLinkLIst.iml" />
+      <module fileurl="file://$PROJECT_DIR$/EasyLRUCatchController/EasyLRUCatchController.iml" filepath="$PROJECT_DIR$/EasyLRUCatchController/EasyLRUCatchController.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Collections/Practice of Collection Framework/Intermediate/Intermediate.iml" filepath="$PROJECT_DIR$/Collections/Practice of Collection Framework/Intermediate/Intermediate.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/LRUCatch.iml" filepath="$PROJECT_DIR$/.idea/LRUCatch.iml" />
+      <module fileurl="file://$PROJECT_DIR$/MiddleLRUMiddleController/MiddleLRUMiddleController.iml" filepath="$PROJECT_DIR$/MiddleLRUMiddleController/MiddleLRUMiddleController.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Collections/Practice of Collection Framework/Practice of Collection Framework.iml" filepath="$PROJECT_DIR$/Collections/Practice of Collection Framework/Practice of Collection Framework.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Collections/Queue/Queue.iml" filepath="$PROJECT_DIR$/Collections/Queue/Queue.iml" />
+      <module fileurl="file://$PROJECT_DIR$/UsingLinkList/UsingLinkList.iml" filepath="$PROJECT_DIR$/UsingLinkList/UsingLinkList.iml" />
+    </modules>
+  </component>
+</project>
